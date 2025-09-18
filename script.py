@@ -1,23 +1,17 @@
+# my_script.py
 import random
 
-Question = input('Question : ')
-random_num = random.randint(1,9)
-
-if random_num==1:
-  print('Yes - definitely.')
-elif random_num==2:
-  print('It is decidedly so.')
-elif random_num==3:
-  print('Without a doubt.')
-elif random_num==4:
-  print('Reply hazy, try again.')
-elif random_num==5:
-  print('Ask again later.')
-elif random_num==6:
-  print('Better not tell you now.')
-elif random_num==7:
-  print('My sources say no.')
-elif random_num==8:
-  print('Outlook not so good.')
-else:
-  print('Very doubtful.')
+def get_answer(question: str) -> str:
+    responses = {
+        1: "Yes - definitely.",
+        2: "It is decidedly so.",
+        3: "Without a doubt.",
+        4: "Reply hazy, try again.",
+        5: "Ask again later.",
+        6: "Better not tell you now.",
+        7: "My sources say no.",
+        8: "Outlook not so good.",
+        9: "Very doubtful."
+    }
+    random_num = random.randint(1, 9)
+    return responses[random_num]
